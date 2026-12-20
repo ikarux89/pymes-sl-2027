@@ -1,8 +1,8 @@
 // =========================================================================
 // CONFIGURA AQUÍ TUS ENLACES DE GUMROAD ANTES DE PUBLICAR LA WEB
 // =========================================================================
-const GUMROAD_PRO_URL = 'https://ordentools.gumroad.com/l/pack-pyme-sl-espana-2027-pro';
-const GUMROAD_LITE_URL = 'https://ordentools.gumroad.com/l/calculadora-tesoreria-sl-2027-lite';
+const GUMROAD_PRO_URL = 'https://ordentools.gumroad.com/l/pack-pyme-sl-espana-2027-pro?wanted=true&utm_source=web&utm_medium=cta&utm_campaign=pymes';
+const GUMROAD_LITE_URL = 'https://ordentools.gumroad.com/l/calculadora-tesoreria-sl-2027-lite?utm_source=web&utm_medium=cta&utm_campaign=pymes&utm_content=lite';
 
 // Constantes fiscales España 2027
 const SS_EMPRESA_PCT = 0.31; // Coste medio Seguridad Social a cargo de la empresa (~31%)
@@ -531,14 +531,14 @@ function bindPair(inputId, rangeId, callback) {
 
 if (typeof document !== 'undefined') {
   document.addEventListener('DOMContentLoaded', () => {
-    // Sync Gumroad CTAs
+    // Preserve HTML hrefs (with ?wanted=true and per-placement UTMs); only fallback if empty
     ['btnProTop', 'btnProComp', 'btnProMain'].forEach((id) => {
       const el = $(id);
-      if (el) el.href = GUMROAD_PRO_URL;
+      if (el && !el.getAttribute('href')) el.href = GUMROAD_PRO_URL;
     });
     ['btnLiteTop', 'btnLiteComp', 'btnLiteMain'].forEach((id) => {
       const el = $(id);
-      if (el) el.href = GUMROAD_LITE_URL;
+      if (el && !el.getAttribute('href')) el.href = GUMROAD_LITE_URL;
     });
 
     // Mode tabs
