@@ -999,3 +999,12 @@ select { font-family: var(--font-sans); font-size: 0.88rem; font-weight: 500; }
 }
 .hero h1, h1, h2 { letter-spacing: -0.025em; }
 .kpi-value, .metric-value, .amount, td, .mono { font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

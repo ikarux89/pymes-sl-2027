@@ -510,13 +510,18 @@
           </div>
           <div class="sc-right">
             <div class="excel-gallery" style="margin-bottom:14px;">
-              <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;">
-                <button type="button" class="eg-tab active" data-img="/img/excel_dashboard.png" data-cap="Dashboard Ejecutivo · KPIs y gráficos automáticos" style="font-size:0.74rem;padding:4px 9px;border:1px solid var(--border);background:var(--forest,#1E4D3B);color:#fff;border-radius:4px;cursor:pointer;font-weight:600;">Dashboard</button>
-                <button type="button" class="eg-tab" data-img="/img/excel_hucha_fiscal.png" data-cap="Hucha Fiscal SL · IVA 303, IRPF 111/115 e IS 202/200" style="font-size:0.74rem;padding:4px 9px;border:1px solid var(--border);background:var(--surface,#fff);color:var(--ink,#1C2520);border-radius:4px;cursor:pointer;">Hucha Fiscal</button>
-                <button type="button" class="eg-tab" data-img="/img/excel_tesoreria_cashflow.png" data-cap="Tesorería Cash Flow 12 meses · Previsión de saldo real" style="font-size:0.74rem;padding:4px 9px;border:1px solid var(--border);background:var(--surface,#fff);color:var(--ink,#1C2520);border-radius:4px;cursor:pointer;">Cash Flow</button>
-                <button type="button" class="eg-tab" data-img="/img/excel_pyg_ebitda.png" data-cap="Cuenta de Resultados PyG · EBITDA y Margen Neto" style="font-size:0.74rem;padding:4px 9px;border:1px solid var(--border);background:var(--surface,#fff);color:var(--ink,#1C2520);border-radius:4px;cursor:pointer;">PyG EBITDA</button>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;" role="tablist" aria-label="Capturas reales del Pack PYME / SL 2027 PRO">
+                <button type="button" class="eg-tab active" data-img="/img/excel_dashboard.png" data-static="/img/excel_dashboard.png" data-alt="Captura real del Dashboard Ejecutivo del Pack PYME / SL España 2027 PRO en Excel" data-cap="Dashboard Ejecutivo · KPIs y gráficos automáticos" style="font-size:0.74rem;padding:4px 9px;border:1px solid var(--border);background:var(--forest,#1E4D3B);color:#fff;border-radius:4px;cursor:pointer;font-weight:600;">Dashboard</button>
+                <button type="button" class="eg-tab" data-img="/img/excel_hucha_fiscal.png" data-static="/img/excel_hucha_fiscal.png" data-alt="Captura real de la Hucha Fiscal SL en Excel (IVA 303, IRPF 111/115 e Impuesto de Sociedades 202/200)" data-cap="Hucha Fiscal SL · IVA 303, IRPF 111/115 e IS 202/200" style="font-size:0.74rem;padding:4px 9px;border:1px solid var(--border);background:var(--surface,#fff);color:var(--ink,#1C2520);border-radius:4px;cursor:pointer;">Hucha Fiscal</button>
+                <button type="button" class="eg-tab" data-img="/img/excel_tesoreria_cashflow.png" data-static="/img/excel_tesoreria_cashflow.png" data-alt="Captura real de Tesorería Cash Flow 12 meses en Excel para PYME y SL" data-cap="Tesorería Cash Flow 12 meses · Previsión de saldo real" style="font-size:0.74rem;padding:4px 9px;border:1px solid var(--border);background:var(--surface,#fff);color:var(--ink,#1C2520);border-radius:4px;cursor:pointer;">Cash Flow</button>
+                <button type="button" class="eg-tab" data-img="/img/excel_pyg_ebitda.png" data-static="/img/excel_pyg_ebitda.png" data-alt="Captura real de la Cuenta de Resultados PyG con EBITDA y Margen Neto en Excel" data-cap="Cuenta de Resultados PyG · EBITDA y Margen Neto" style="font-size:0.74rem;padding:4px 9px;border:1px solid var(--border);background:var(--surface,#fff);color:var(--ink,#1C2520);border-radius:4px;cursor:pointer;">PyG EBITDA</button>
+                <button type="button" class="eg-tab" data-img="/img/excel_nominas_coste.png" data-static="/img/excel_nominas_coste.png" data-alt="Captura real de la pestaña Nóminas y Coste Real Empresa (Seguridad Social e IRPF 111) en Excel" data-cap="Nóminas y Coste Empresa · Bruto, SS ~31 % y Modelo 111" style="font-size:0.74rem;padding:4px 9px;border:1px solid var(--border);background:var(--surface,#fff);color:var(--ink,#1C2520);border-radius:4px;cursor:pointer;">Nóminas</button>
+                <button type="button" class="eg-tab" data-img="/img/excel_pyme_demo.gif" data-static="/img/excel_dashboard.png" data-alt="Recorrido animado por las 5 pestañas principales del Pack PYME / SL 2027 PRO en Excel: Dashboard, Hucha Fiscal, Cash Flow, PyG EBITDA y Nóminas" data-cap="Vista rápida (GIF) · 5 pestañas reales del Pack SL (respeta reducción de movimiento)" style="font-size:0.74rem;padding:4px 9px;border:1px solid var(--border);background:var(--surface,#fff);color:var(--ink,#1C2520);border-radius:4px;cursor:pointer;">Vista rápida (GIF)</button>
               </div>
-              <img id="egMainImg" src="/img/excel_dashboard.png" alt="Captura real del Pack PYME / SL España 2027 PRO en Excel" style="width:100%;height:auto;border:1px solid var(--border);border-radius:2px;display:block;" loading="eager" decoding="async" />
+              <picture>
+                <source id="egReducedSrc" media="(prefers-reduced-motion: reduce)" srcset="/img/excel_dashboard.png" />
+                <img id="egMainImg" src="/img/excel_dashboard.png" alt="Captura real del Dashboard Ejecutivo del Pack PYME / SL España 2027 PRO en Excel" width="1280" height="720" style="width:100%;height:auto;border:1px solid var(--border);border-radius:2px;display:block;" loading="eager" decoding="async" />
+              </picture>
               <div id="egCap" style="font-size:0.74rem;color:var(--muted);margin-top:6px;text-align:center;">Dashboard Ejecutivo · KPIs y gráficos automáticos</div>
               <div style="display:grid;grid-template-columns:1.15fr 0.85fr;gap:10px;margin-top:12px;">
                 <figure style="margin:0;">
@@ -532,12 +537,15 @@
                 (function(){
                   var tabs = document.querySelectorAll('.excel-gallery .eg-tab');
                   var img = document.getElementById('egMainImg');
+                  var reducedSrc = document.getElementById('egReducedSrc');
                   var cap = document.getElementById('egCap');
                   tabs.forEach(function(btn){
                     btn.addEventListener('click', function(){
                       tabs.forEach(function(b){ b.style.background='var(--surface,#fff)'; b.style.color='var(--ink,#1C2520)'; b.style.fontWeight='400'; });
                       btn.style.background='var(--forest,#1E4D3B)'; btn.style.color='#fff'; btn.style.fontWeight='600';
                       img.src = btn.getAttribute('data-img');
+                      if (btn.getAttribute('data-alt')) img.alt = btn.getAttribute('data-alt');
+                      if (reducedSrc) reducedSrc.srcset = btn.getAttribute('data-static') || btn.getAttribute('data-img');
                       cap.textContent = btn.getAttribute('data-cap');
                     });
                   });
