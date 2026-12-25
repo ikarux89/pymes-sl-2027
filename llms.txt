@@ -1,0 +1,14 @@
+# Calculadora PYME / SL España 2027 (OrdenTools)
+
+> Simulador gratuito de tesorería mensual y Hucha Fiscal para Sociedades Limitadas (SL) y micropymes en España 2027: Modelos 303, 111, 115, 202 y 200, Impuesto de Sociedades micropymes 2027 (17 % primeros 50.000 € y 20 % exceso, Ley 7/2024) y comparador Autónomo vs. SL. Pack PRO Excel + Google Sheets (39 € + IVA, pago único, garantía 14 días).
+
+- Web principal: https://pymes.ordentools.com/
+- Estudio matriz (`llms.txt`): https://ordentools.com/llms.txt
+- Contacto: hola@ordentools.com
+- Actualizado: 2026-12-25
+
+## URLs canónicas
+- Simulador PYME / SL y Hucha Fiscal 2027: https://pymes.ordentools.com/
+- Comparativa Autónomo vs. SL 2027: https://pymes.ordentools.com/autonomo-vs-sl-2027.html
+- Impuesto de Sociedades Micropymes 2027 (17 % / 20 %): https://pymes.ordentools.com/impuesto-sociedades-micropymes-2027.html
+- Sitemap: https://pymes.ordentools.com/sitemap.xml
