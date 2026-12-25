@@ -11,4 +11,6 @@
 - Simulador PYME / SL y Hucha Fiscal 2027: https://pymes.ordentools.com/
 - Comparativa Autónomo vs. SL 2027: https://pymes.ordentools.com/autonomo-vs-sl-2027.html
 - Impuesto de Sociedades Micropymes 2027 (17 % / 20 %): https://pymes.ordentools.com/impuesto-sociedades-micropymes-2027.html
+- Sueldo Administrador SL 2027 (Nómina vs. Dividendos): https://pymes.ordentools.com/sueldo-administrador-sl-nomina-o-dividendos-2027.html
+- Calendario Fiscal SL y PYMEs España 2027 (303, 111, 115, 202, 200): https://pymes.ordentools.com/calendario-fiscal-sl-pymes-2027.html
 - Sitemap: https://pymes.ordentools.com/sitemap.xml
